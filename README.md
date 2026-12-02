@@ -17,15 +17,15 @@ The specification consists of **66 active requirements** categorized by Function
 
 ### System Models
 * **System Context Model (`M1`):** Defines system boundaries and data flows between Students, Library Staff, University Account Service, and Campus Email Service.
-  ![System Context Model](images/M1.png)
+  ![System Context Model](M1.png)
 * **Use Case Model (`M2`):** Covers 8 core use cases (`UC-01` through `UC-08`) including booking, cancellations, room maintenance, closures, and replacement offer workflows.
-  ![Use Case Diagram](images/M2.png)
+  ![Use Case Diagram](M2.png)
 * **Booking Activity View (`M3`):** Models atomic conflict-rechecking and reservation persistence logic to prevent race conditions and double-bookings.
-  ![Activity Diagram](images/M3.png)
+  ![Activity Diagram](M3.png)
 * **Domain Conceptual Class Model (`M4`):** Maps 9 core domain entities (`Account`, `Room`, `OperatingInterval`, `RoomClosure`, `Reservation`, `QueueEntry`, `ReplacementPreference`, `ReplacementOffer`, `Notification`, and `AuditEvent`).
-  ![Class Diagram](images/M4.png)
+  ![Class Diagram](M4.png)
 * **Replacement Offer State Machine (`M5`):** Models offer lifecycles (`Held`, `Accepted`, `Declined`, `Expired`, `Invalidated`, `DeliveryFailed`, `Withdrawn`) with deterministic guard conditions.
-  ![State Machine](images/M5.png)
+  ![State Machine](M5.png)
 
 ## Repository Structure
 ```text
